@@ -1,0 +1,6 @@
+Experiment,Hidden Layers,Neurons,Activation,Learning Rate,Batch Size,Epochs Run,Train Acc,Test Acc
+Exp 1 – Baseline,2,"64, 32",ReLU,0.001,32,29,0.9881,0.9875
+Exp 2 – Deeper Network,3,"128,64,32",ReLU,0.001,32,19,0.9887,0.985
+Exp 3 – Higher LR,2,"64, 32",ReLU,0.01,32,14,0.9844,0.985
+Exp 4 – tanh+LargeBatch,2,"64, 32",tanh,0.001,64,32,0.9875,0.99
+Exp 5 – Small+Low LR,2,"32, 16",ReLU,0.0001,16,100,0.985,0.985

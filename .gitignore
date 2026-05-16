@@ -1,0 +1,19 @@
+# Dataset - do not upload to GitHub
+customer_churn_nn.csv
+customer_churn_nn.xlsx
+customer_churn_nn
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
